@@ -2,7 +2,7 @@
 
 Crocyan 是自托管的媒体库管理与媒体服务应用，提供元数据补全、订阅、封面生成和独立的 Emby 协议兼容服务。账号与媒体库权限由 Crocyan 本地管理，播放器直接连接媒体服务。
 
-[使用文档](https://waynenet.github.io/Crocyan_Releases/) · [GitHub Wiki](https://github.com/Waynenet/Crocyan_Releases/wiki) · [版本发布](https://github.com/Waynenet/Crocyan_Releases/releases)
+[使用文档](https://waynenet.github.io/Crocyan_Releases/) · [隐私政策](https://waynenet.github.io/Crocyan_Releases/privacy.html) · [GitHub Wiki](https://github.com/Waynenet/Crocyan_Releases/wiki) · [版本发布](https://github.com/Waynenet/Crocyan_Releases/releases)
 
 ## 主要功能
 
