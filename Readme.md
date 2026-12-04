@@ -13,6 +13,10 @@ Crocyan 是自托管的媒体库管理与媒体服务应用，提供元数据补
 - **用户与播放**：管理本地账号及媒体库权限，供 Emby 协议客户端浏览、播放和续播。
 - **通知与同步**：通过 Telegram 接收通知；每位用户独立绑定 Trakt，同步自己的观看记录与进度，个人令牌仅保存在本机数据库。
 
+> Crocyan uses Trakt but is not endorsed or certified by Trakt
+
+Crocyan 使用 Trakt，但未获得 Trakt 的认可或认证。
+
 ## Docker 部署
 
 安装 Docker 和 Docker Compose，创建 `docker-compose.yml`，将媒体路径替换为自己的目录：
@@ -31,7 +35,7 @@ services:
       DB_HOST: db
       DB_PORT: "5432"
       DB_USER: crocyan
-      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD before starting}
+      DB_PASSWORD: crocyan
       DB_NAME: crocyan
       # 可选：指定管理员账号和密码，以下两项需成对启用
       # CROCYAN_ADMIN_USERNAME: admin
@@ -45,7 +49,7 @@ services:
     image: postgres:18
     environment:
       POSTGRES_USER: crocyan
-      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD before starting}
+      POSTGRES_PASSWORD: crocyan
       POSTGRES_DB: crocyan
     volumes:
       - postgres_data:/var/lib/postgresql
@@ -58,16 +62,19 @@ services:
 
 volumes:
   postgres_data:
+
+networks:
+  default:
+    driver: bridge
 ```
 
-在同一目录设置数据库口令并启动：
+在同一目录启动：
 
 ```bash
-export DB_PASSWORD='替换为自己的强密码'
 docker compose up -d
 ```
 
-PowerShell 使用 `$env:DB_PASSWORD = "替换为自己的强密码"` 设置口令，再执行启动命令。宿主机目录权限可通过 `PUID`、`PGID` 和 `UMASK` 调整，配置与日志保存在 `./config`。
+宿主机目录权限可通过 `PUID`、`PGID` 和 `UMASK` 调整，配置与日志保存在 `./config`。
 
 ## 首次使用
 
