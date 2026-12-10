@@ -87,6 +87,8 @@ docker compose up -d
 
 ## 更新与帮助
 
+Linux 镜像和 [Release](https://github.com/Waynenet/Crocyan_Releases/releases) 中的应用更新包均包含已编译的后端模块，安装和更新无需编译器。
+
 在管理端「版本管理」检查版本并执行应用内更新。升级前备份 `./config` 和 PostgreSQL；基础镜像升级方式见[版本与升级](https://waynenet.github.io/Crocyan_Releases/wiki/Upgrade.html)。
 
 外部服务配置见[接入说明](https://waynenet.github.io/Crocyan_Releases/wiki/Integrations.html)，遇到问题先查看任务日志，再参考[常见问题](https://waynenet.github.io/Crocyan_Releases/wiki/FAQ.html)。
