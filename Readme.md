@@ -2,7 +2,7 @@
 
 Crocyan 是自托管的媒体库管理与媒体服务应用，提供元数据补全、订阅、封面生成和独立的 Emby 协议兼容服务。账号与媒体库权限由 Crocyan 本地管理，播放器直接连接媒体服务。
 
-[使用文档](https://waynenet.github.io/Crocyan_Releases/) · [隐私政策](https://waynenet.github.io/Crocyan_Releases/privacy.html) · [GitHub Wiki](https://github.com/Waynenet/Crocyan_Releases/wiki) · [版本发布](https://github.com/Waynenet/Crocyan_Releases/releases)
+[使用文档](https://crocyan.github.io/Crocyan_Releases/) · [隐私政策](https://crocyan.github.io/Crocyan_Releases/privacy.html) · [GitHub Wiki](https://github.com/Crocyan/Crocyan_Releases/wiki) · [版本发布](https://github.com/Crocyan/Crocyan_Releases/releases)
 
 ## 主要功能
 
@@ -83,12 +83,12 @@ docker compose up -d
 3. 在用户管理中创建播放器账号并分配媒体库权限，播放器连接 `http://服务器地址:10000`。
 4. 按需配置 MoviePilot、Telegram 和 AI；Trakt 在「用户中心 → 我的 Trakt」中绑定，默认无需配置应用或回调。
 
-详细步骤见[部署与首次登录](https://waynenet.github.io/Crocyan_Releases/wiki/Quick-Start.html)和[媒体库与播放器](https://waynenet.github.io/Crocyan_Releases/wiki/Library-Setup.html)。
+详细步骤见[部署与首次登录](https://crocyan.github.io/Crocyan_Releases/wiki/Quick-Start.html)和[媒体库与播放器](https://crocyan.github.io/Crocyan_Releases/wiki/Library-Setup.html)。
 
 ## 更新与帮助
 
-Linux 镜像和 [Release](https://github.com/Waynenet/Crocyan_Releases/releases) 中的应用更新包均包含已编译的后端模块，安装和更新无需编译器。
+Linux 镜像和 [Release](https://github.com/Crocyan/Crocyan_Releases/releases) 中的应用更新包均包含已编译的后端模块，安装和更新无需编译器。
 
-在管理端「版本管理」检查版本并执行应用内更新。升级前备份 `./config` 和 PostgreSQL；基础镜像升级方式见[版本与升级](https://waynenet.github.io/Crocyan_Releases/wiki/Upgrade.html)。
+在管理端「版本管理」检查版本并执行应用内更新。升级前备份 `./config` 和 PostgreSQL；基础镜像升级方式见[版本与升级](https://crocyan.github.io/Crocyan_Releases/wiki/Upgrade.html)。
 
-外部服务配置见[接入说明](https://waynenet.github.io/Crocyan_Releases/wiki/Integrations.html)，遇到问题先查看任务日志，再参考[常见问题](https://waynenet.github.io/Crocyan_Releases/wiki/FAQ.html)。
+外部服务配置见[接入说明](https://crocyan.github.io/Crocyan_Releases/wiki/Integrations.html)，遇到问题先查看任务日志，再参考[常见问题](https://crocyan.github.io/Crocyan_Releases/wiki/FAQ.html)。
