@@ -1,8 +1,10 @@
-# Crocyan（克罗西恩）
+# ![Crocyan（克罗西恩）](.github/assets/crocyan-banner.svg)
 
-Crocyan 是自托管的媒体库管理与媒体服务应用，提供元数据补全、订阅、封面生成和独立的 Emby 协议兼容服务。账号与媒体库权限由 Crocyan 本地管理，播放器直接连接媒体服务。
+**Crocyan（克罗西恩）** 是一款自托管的媒体服务器，能帮你整理片库、补全影视资料、订阅剧集和生成封面。你可以在本地管理账号和片库权限，用兼容 Emby 协议的播放器直接连接 Crocyan。
 
-[使用文档](https://crocyan.github.io/Crocyan_Releases/) · [隐私政策](https://crocyan.github.io/Crocyan_Releases/privacy.html) · [GitHub Wiki](https://github.com/Crocyan/Crocyan_Releases/wiki) · [版本发布](https://github.com/Crocyan/Crocyan_Releases/releases)
+[**快速部署**](#docker-部署) · [使用文档](https://crocyan.github.io/Crocyan_Releases/) · [版本发布](https://github.com/Crocyan/Crocyan_Releases/releases) · [GitHub Wiki](https://github.com/Crocyan/Crocyan_Releases/wiki)
+
+订阅 [Telegram 频道](https://t.me/crocyanmediacenter) 接收发版通知和更新日志，或加入 [Telegram 交流群](https://t.me/crocyanmedia) 讨论使用问题、分享经验。
 
 ## 主要功能
 
@@ -15,7 +17,7 @@ Crocyan 是自托管的媒体库管理与媒体服务应用，提供元数据补
 
 > Crocyan uses Trakt but is not endorsed or certified by Trakt
 
-Crocyan 使用 Trakt，但未获得 Trakt 的认可或认证。
+Crocyan 使用 Trakt，但未获得 Trakt 的认可或认证。数据处理方式见[隐私政策](https://crocyan.github.io/Crocyan_Releases/privacy.html)。
 
 ## Docker 部署
 
@@ -78,7 +80,7 @@ docker compose up -d
 
 ## 首次使用
 
-1. 打开 `http://服务器地址:1000`。首次生成的管理员口令位于 `./config/media_server_init_password.txt`。
+1. 打开 `http://服务器地址:1000`。首次登录时，从宿主机 `./config` 目录下的 `media_server_init_password.txt` 文件读取管理员口令。
 2. 配置 TMDb API Key，添加媒体库并填写容器路径（例如 `/media`），保存后执行扫描。
 3. 在用户管理中创建播放器账号并分配媒体库权限，播放器连接 `http://服务器地址:10000`。
 4. 按需配置 MoviePilot、Telegram 和 AI；Trakt 在「用户中心 → 我的 Trakt」中绑定，默认无需配置应用或回调。

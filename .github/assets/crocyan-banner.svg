@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <title>Crocyan</title>
+  <defs><radialGradient id="deep" cx=".23" cy=".07" r="1"><stop stop-color="#134156"/><stop offset=".69" stop-color="#0D1B31"/><stop offset="1" stop-color="#091326"/></radialGradient></defs>
+  <clipPath id="bounds"><rect width="1280" height="640" rx="22" ry="44"/></clipPath>
+  <g transform="scale(1 .5)" clip-path="url(#bounds)">
+    <rect width="1280" height="640" fill="url(#deep)"/>
+    <path d="M-20 362 C200 737 605 410 889 518 S1200 640 1360 330" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.24"/>
+    <path d="M420 -240 C671 -50 867 -156 1070 10 S1310 78 1370 14" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.08"/>
+    <path d="M-20 379 C200 753 605 430 889 530 S1200 652 1360 354" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.224"/>
+    <path d="M420 -225 C671 -40 867 -138 1070 23 S1310 98 1370 25" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.089"/>
+    <path d="M-20 396 C200 769 605 450 889 542 S1200 664 1360 378" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.208"/>
+    <path d="M420 -210 C671 -30 867 -120 1070 36 S1310 118 1370 36" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.098"/>
+    <path d="M-20 413 C200 785 605 470 889 554 S1200 676 1360 402" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.192"/>
+    <path d="M420 -195 C671 -20 867 -102 1070 49 S1310 138 1370 47" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.107"/>
+    <path d="M-20 430 C200 801 605 490 889 566 S1200 688 1360 426" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.176"/>
+    <path d="M420 -180 C671 -10 867 -84 1070 62 S1310 158 1370 58" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.116"/>
+    <path d="M-20 447 C200 817 605 510 889 578 S1200 700 1360 450" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.16"/>
+    <path d="M420 -165 C671 0 867 -66 1070 75 S1310 178 1370 69" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.125"/>
+    <path d="M-20 464 C200 833 605 530 889 590 S1200 712 1360 474" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.144"/>
+    <path d="M420 -150 C671 10 867 -48 1070 88 S1310 198 1370 80" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.134"/>
+    <path d="M-20 481 C200 849 605 550 889 602 S1200 724 1360 498" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.128"/>
+    <path d="M420 -135 C671 20 867 -30 1070 101 S1310 218 1370 91" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.143"/>
+    <path d="M-20 498 C200 865 605 570 889 614 S1200 736 1360 522" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.112"/>
+    <path d="M420 -120 C671 30 867 -12 1070 114 S1310 238 1370 102" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.152"/>
+    <path d="M-20 515 C200 881 605 590 889 626 S1200 748 1360 546" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.096"/>
+    <path d="M420 -105 C671 40 867 6 1070 127 S1310 258 1370 113" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.161"/>
+    <path d="M-20 532 C200 897 605 610 889 638 S1200 760 1360 570" fill="none" stroke="#29E3C2" stroke-width="1.8" opacity="0.08"/>
+    <path d="M420 -90 C671 50 867 24 1070 140 S1310 278 1370 124" fill="none" stroke="#4ACCCC" stroke-width="1.8" opacity="0.17"/>
+  </g>
+  <g transform="translate(293 72) scale(1.72)">
+    <defs><linearGradient id="scale" x1="0.4" y1="0" x2="0.6" y2="1"><stop offset="0.000" stop-color="#87FFCF"/><stop offset="0.500" stop-color="#25E9BC"/><stop offset="1.000" stop-color="#00BED5"/></linearGradient></defs>
+    <path fill="url(#scale)" fill-rule="evenodd" d="M 12 43 L 5 36 Q 2 32 7 31 L 19 29 L 16 19 Q 15 14 20 16 L 31 20 C 39 7 60 9 65 26 L 67 32 L 88 32 Q 97 32 96 41 C 95 54 85 59 72 59 H 67 L 62 67 Q 60.5 69.5 59 67 L 54 59 H 45 Q 37 59 32 54 C 33 69 49 76 68 74 L 83 72 Q 90 71 86 77 C 80 86 64 91 49 91 C 22 91 4 72 12 43 Z M 51 31 A 5.5 5.5 0 1 0 40 31 A5.5 5.5 0 1 0 51 31 Z M 85 42 A 2.9 2.9 0 1 0 79.2 42 A 2.9 2.9 0 1 0 85 42Z"/>
+    <path fill="url(#scale)" fill-rule="evenodd" transform="translate(123 -2) skewX(-10) scale(.87 1)" d="
+M53 51 C57 54 54 62 47 68 C38 76 23 78 12 72 C-3 64 -3 42 6 27 C14 14 28 7 42 10 C56 13 61 25 54 36 C50 42 42 43 38 39 C36 37 38 36 40 32 C44 25 42 20 36 20 C26 20 18 32 16 44 C13 61 22 68 34 64 C45 60 49 48 53 51 Z
+M60 36 Q60 31 66 31 Q74 31 73 40 C78 30 86 28 89 32 C91 35 89 43 85 44 C78 44 73 50 73 62 V69 Q73 75 66 75 Q60 75 60 70 Z
+M111 30 C124 30 132 39 131 52 C130 67 121 76 107 76 C94 76 86 67 87 54 C88 40 97 30 111 30 Z
+M111 40 C105 40 101 47 101 56 C101 62 103 66 108 66 C114 66 117 58 117 50 C117 44 115 40 111 40 Z
+M173 59 C177 63 168 76 153 76 C141 76 135 68 135 57 C135 41 146 30 160 30 C171 30 177 38 173 47 C171 51 165 52 162 50 C159 48 164 40 158 40 C152 40 148 50 149 57 C150 66 158 67 166 61 Q171 57 173 59 Z
+M179 38 Q179 31 187 31 Q193 31 193 36 V57 C193 68 206 64 206 51 V38 Q206 31 214 31 Q220 31 220 36 V68 C220 88 207 97 185 97 C165 97 149 87 131 89 Q126 90 129 86 C140 75 164 84 184 85 C199 86 206 81 206 69 C195 80 179 77 179 60 Z
+M255 35 Q256 31 263 31 Q269 31 269 37 V68 Q269 75 262 75 Q255 75 255 69 C245 82 224 77 225 56 C226 36 242 23 255 35 Z
+M249 41 C243 41 239 49 239 57 C239 70 255 67 255 48 Q255 41 249 41 Z
+M275 37 Q275 31 282 31 Q289 31 289 38 C301 24 318 29 318 45 V60 Q318 65 324 61 C329 57 332 61 329 66 C325 73 318 77 311 75 Q304 73 304 64 V48 C304 36 289 43 289 56 V68 Q289 75 281 75 Q275 75 275 70 Z"/>
+  </g>
+</svg>
