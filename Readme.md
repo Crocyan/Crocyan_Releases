@@ -28,8 +28,7 @@ services:
   crocyan:
     image: crocyan/crocyan:latest
     ports:
-      - "1000:1000"    # 管理端
-      - "10000:10000"  # 媒体服务
+      - "10000:10000"  # 网页、管理 API 与媒体服务
     volumes:
       - ./config:/config
       - /path/to/media:/media
@@ -48,7 +47,7 @@ services:
         condition: service_healthy
 
   db:
-    image: postgres:18
+    image: postgres:18   # 可与MoviePliot共用一个数据库
     environment:
       POSTGRES_USER: crocyan
       POSTGRES_PASSWORD: crocyan
@@ -80,10 +79,10 @@ docker compose up -d
 
 ## 首次使用
 
-1. 打开 `http://服务器地址:1000`。首次登录时，从宿主机 `./config` 目录下的 `media_server_init_password.txt` 文件读取管理员口令。
+1. 打开 `http://服务器地址:10000`。登录后进入网页媒体库；首次登录时，从宿主机 `./config` 目录下的 `media_server_init_password.txt` 文件读取管理员口令。
 2. 配置 TMDb API Key，添加媒体库并填写容器路径（例如 `/media`），保存后执行扫描。
-3. 在用户管理中创建播放器账号并分配媒体库权限，播放器连接 `http://服务器地址:10000`。
-4. 按需配置 MoviePilot、Telegram 和 AI；Trakt 在「用户中心 → 我的 Trakt」中绑定，默认无需配置应用或回调。
+3. 在齿轮菜单的用户管理中创建账号并分配媒体库权限；浏览器可直接浏览并播放 MP4 / WebM，Emby 客户端连接同一地址 `http://服务器地址:10000`。
+4. 按需配置 MoviePilot、Telegram 和 AI；Trakt 在「设置 → 个人设置」中绑定，默认无需配置应用或回调。
 
 详细步骤见[部署与首次登录](https://crocyan.github.io/Crocyan_Releases/wiki/Quick-Start.html)和[媒体库与播放器](https://crocyan.github.io/Crocyan_Releases/wiki/Library-Setup.html)。
 
